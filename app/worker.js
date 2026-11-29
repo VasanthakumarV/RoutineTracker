@@ -3,8 +3,8 @@
 // they wait here and go to the engine's handler once it's set.
 const early = [];
 self.onmessage = (e) => early.push(e);
-importScripts("./routine-web.js?v=4a5cd8793ae6");
-wasm_bindgen("./routine-web_bg.wasm?v=4a5cd8793ae6").then(
+importScripts("./routine-web.js?v=9626ceb8455f");
+wasm_bindgen("./routine-web_bg.wasm?v=9626ceb8455f").then(
   () => {
     for (const e of early.splice(0)) self.onmessage(e);
   },
